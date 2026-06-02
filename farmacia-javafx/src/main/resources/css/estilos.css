@@ -1,0 +1,112 @@
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f0f4f8;
+}
+
+.barra-superior {
+    -fx-background-color: linear-gradient(to right, #0d9488, #14b8a6);
+}
+
+.barra-vendedor {
+    -fx-background-color: linear-gradient(to right, #d97706, #f59e0b);
+}
+
+.vendedor-root {
+    -fx-background-color: #fff7ed;
+}
+
+.titulo-app {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.subtitulo {
+    -fx-text-fill: #e0f2f1;
+    -fx-font-size: 12px;
+}
+
+.btn-nav {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+}
+
+.btn-nav:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.35);
+}
+
+.panel-formulario {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-padding: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 8, 0, 0, 2);
+}
+
+.titulo-seccion {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f766e;
+}
+
+.btn-primary {
+    -fx-background-color: #0d9488;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 8 18;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #0f766e;
+}
+
+.btn-secondary {
+    -fx-background-color: #e2e8f0;
+    -fx-text-fill: #334155;
+    -fx-background-radius: 6;
+    -fx-padding: 8 18;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #cbd5e1;
+}
+
+.btn-danger {
+    -fx-background-color: #dc2626;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 8 18;
+    -fx-cursor: hand;
+}
+
+.btn-danger:hover {
+    -fx-background-color: #b91c1c;
+}
+
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+}
+
+.table-view .column-header {
+    -fx-background-color: #ccfbf1;
+    -fx-font-weight: bold;
+}
+
+.text-field, .date-picker {
+    -fx-background-radius: 4;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 4;
+}
+
+.text-field:focused {
+    -fx-border-color: #14b8a6;
+}

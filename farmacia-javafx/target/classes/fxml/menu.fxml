@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="pe.upeu.farmacia.controller.MenuController"
+            fx:id="rootPane"
+            stylesheets="@../css/estilos.css">
+
+    <top>
+        <VBox fx:id="barraSuperior" styleClass="barra-superior">
+            <HBox alignment="CENTER_LEFT" spacing="12">
+                <padding>
+                    <Insets top="16" right="24" bottom="16" left="24"/>
+                </padding>
+                <Label text="Sistema de Gestion de Farmacia" styleClass="titulo-app"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button fx:id="btnMedicamentos" text="Medicamentos" onAction="#mostrarMedicamentos" styleClass="btn-nav"/>
+                <Button fx:id="btnClientes" text="Clientes" onAction="#mostrarClientes" styleClass="btn-nav"/>
+                <Button fx:id="btnProveedores" text="Proveedores" onAction="#mostrarProveedores" styleClass="btn-nav"/>
+                <Button fx:id="btnCompras" text="Compras" onAction="#mostrarCompras" styleClass="btn-nav"/>
+                <Button fx:id="btnVentas" text="Ventas" onAction="#mostrarVentas" styleClass="btn-nav"/>
+                <Button text="Reportes" onAction="#mostrarReportes" styleClass="btn-nav" fx:id="btnReportes"/>
+                <Button text="Cerrar sesion" onAction="#cerrarSesion" styleClass="btn-secondary"/>
+            </HBox>
+            <Label fx:id="lblEstado" text="Cargando..." styleClass="subtitulo"/>
+            <padding>
+                <Insets bottom="8" left="24"/>
+            </padding>
+        </VBox>
+    </top>
+
+    <center>
+        <StackPane fx:id="contenido"/>
+    </center>
+</BorderPane>

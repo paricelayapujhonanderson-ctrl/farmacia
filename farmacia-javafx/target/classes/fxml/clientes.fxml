@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="pe.upeu.farmacia.controller.ClienteController" spacing="12">
+    <padding>
+        <Insets top="16" right="24" bottom="16" left="24"/>
+    </padding>
+
+    <Label text="Gestion de Clientes" styleClass="titulo-seccion"/>
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <TextField fx:id="txtBuscar" promptText="Buscar por DNI, nombre o apellido..." HBox.hgrow="ALWAYS"/>
+        <Button text="Buscar" onAction="#buscar" styleClass="btn-primary"/>
+    </HBox>
+
+    <TableView fx:id="tabla" VBox.vgrow="ALWAYS" prefHeight="280">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="colDni" text="DNI" prefWidth="100"/>
+            <TableColumn fx:id="colNombre" text="Nombre" prefWidth="140"/>
+            <TableColumn fx:id="colApellido" text="Apellido" prefWidth="140"/>
+            <TableColumn fx:id="colTelefono" text="Telefono" prefWidth="120"/>
+            <TableColumn fx:id="colDireccion" text="Direccion" prefWidth="220"/>
+        </columns>
+    </TableView>
+
+    <VBox styleClass="panel-formulario" spacing="10">
+        <Label fx:id="lblModo" text="Nuevo cliente" styleClass="titulo-seccion"/>
+        <GridPane hgap="12" vgap="10">
+            <columnConstraints>
+                <ColumnConstraints percentWidth="50"/>
+                <ColumnConstraints percentWidth="50"/>
+            </columnConstraints>
+
+            <Label text="DNI *" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtDni" promptText="8 digitos" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+
+            <Label text="Nombre *" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            <TextField fx:id="txtNombre" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <Label text="Apellido *" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtApellido" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+
+            <Label text="Telefono" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+            <TextField fx:id="txtTelefono" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+            <Label text="Direccion" GridPane.rowIndex="4" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+            <TextField fx:id="txtDireccion" GridPane.rowIndex="5" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+        </GridPane>
+
+        <HBox spacing="10" alignment="CENTER_RIGHT">
+            <Button text="Limpiar" onAction="#limpiar" styleClass="btn-secondary"/>
+            <Button text="Eliminar" onAction="#eliminar" styleClass="btn-danger"/>
+            <Button fx:id="btnAgregar" text="Agregar" onAction="#agregar" styleClass="btn-primary"/>
+        </HBox>
+    </VBox>
+</VBox>
